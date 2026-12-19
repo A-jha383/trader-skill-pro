@@ -1,0 +1,24 @@
+{
+  "name": "trader-skill-pro",
+  "description": "11 Claude skills that copy the investors you trust, watch the news and Congress, size every trade to your budget, and never place an order without your yes.",
+  "version": "1.1.0",
+  "author": {
+    "name": "A-jha383",
+    "url": "https://github.com/A-jha383"
+  },
+  "homepage": "https://github.com/A-jha383/trader-skill-pro",
+  "repository": "https://github.com/A-jha383/trader-skill-pro",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "investing",
+    "13f",
+    "stock-market",
+    "congress-trades",
+    "portfolio",
+    "nse",
+    "xetra"
+  ],
+  "skills": "./"
+}
